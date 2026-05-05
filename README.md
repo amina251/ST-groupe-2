@@ -8,4 +8,4 @@ This is a simple project to practice Git and GitHub.
 - JavaScript interaction
 
 ## Author
-Your Name
+Bouzebra amina
